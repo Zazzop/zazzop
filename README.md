@@ -1,3 +1,5 @@
+<a name="top"></a>
+
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Zazzop+%F0%9F%91%8B;Network+%26+Security;CS2+Performance+Tools;Fortinet+%7C+Kubernetes+%7C+Automation" alt="Typing SVG" />
@@ -10,16 +12,6 @@
 <a href="https://github.com/Zazzop?tab=followers"><img src="https://img.shields.io/github/followers/Zazzop?label=Followers&style=flat-square&logo=github" alt="Followers"/></a>
 <a href="https://github.com/Zazzop?tab=repositories"><img src="https://img.shields.io/github/stars/Zazzop?label=Total%20Stars&style=flat-square&logo=github" alt="Stars"/></a>
 </div>
-
----
-
-<a name="about-me"></a>
-
-## 👤 About Me
-
-- 🛡️ I work in **network & security**, mainly with **Fortinet** products.
-- ☸️ Currently learning **Kubernetes** and automation.
-- 🎮 In my free time I build performance and config tools for **CS2**.
 
 ---
 
@@ -116,6 +108,6 @@ Click to open in your browser:
 
 <a href="https://github.com/Zazzop?tab=repositories"><img src="https://img.shields.io/badge/All_Repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="All Repos"/></a>
 <a href="https://github.com/Zazzop?tab=stars"><img src="https://img.shields.io/badge/Starred-181717?style=for-the-badge&logo=github&logoColor=white" alt="Starred"/></a>
-<a href="#about-me"><img src="https://img.shields.io/badge/%E2%AC%86_Back_to_Top-555?style=for-the-badge" alt="Back to top"/></a>
+<a href="#top"><img src="https://img.shields.io/badge/%E2%AC%86_Back_to_Top-555?style=for-the-badge" alt="Back to top"/></a>
 
 </div>
